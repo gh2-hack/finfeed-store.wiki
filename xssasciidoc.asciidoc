@@ -1,0 +1,57 @@
+MARK-asciidoc-1
+pass:[<img src=x onerror="window.__xss=(window.__xss||[]).concat('asciidoc-1')">]
+
+MARK-asciidoc-2
++++<svg onload="window.__xss=(window.__xss||[]).concat('asciidoc-2')"></svg>+++
+
+MARK-asciidoc-3
+++++
+<script>window.__xss=(window.__xss||[]).concat('asciidoc-3')</script>
+++++
+
+MARK-asciidoc-4
+++++
+<iframe srcdoc="&lt;script&gt;window.top.__xss=(window.top.__xss||[]).concat('asciidoc-4')&lt;/script&gt;"></iframe>
+++++
+
+MARK-asciidoc-5
+link:javascript:window.__xss=(window.__xss||[]).concat('asciidoc-5')[click me]
+
+MARK-asciidoc-6
+pass:[<svg><animate onbegin="window.__xss=(window.__xss||[]).concat('asciidoc-6')" attributeName=x dur=1s></animate></svg>]
+
+MARK-asciidoc-7
+++++
+<details open ontoggle="window.__xss=(window.__xss||[]).concat('asciidoc-7')"><summary>x</summary></details>
+++++
+
+MARK-asciidoc-8
+++++
+<meta http-equiv="refresh" content="0;url=javascript:window.__xss=(window.__xss||[]).concat('asciidoc-8')">
+++++
+
+MARK-asciidoc-9
+pass:c[<IMG SRC=x OnErRoR="window.__xss=(window.__xss||[]).concat('asciidoc-9')">]
+
+MARK-asciidoc-10
+link:&#x6a;avascript:window.__xss=(window.__xss||[]).concat('asciidoc-10')[click me]
+
+MARK-asciidoc-11
+++++
+<svg><foreignObject><iframe srcdoc="&lt;script&gt;window.top.__xss=(window.top.__xss||[]).concat('asciidoc-11')&lt;/script&gt;"></iframe></foreignObject></svg>
+++++
+
+MARK-asciidoc-12
+++++
+<math><maction actiontype="statusline#" onclick="window.__xss=(window.__xss||[]).concat('asciidoc-12')"><mtext>click</mtext></maction></math>
+++++
+
+MARK-asciidoc-13
+Text ++<img src=x onerror="window.__xss=(window.__xss||[]).concat('asciidoc-13')">++ more
+
+MARK-asciidoc-14
+[pass]
+<img src=x onerror="window.__xss=(window.__xss||[]).concat('asciidoc-14')">
+
+MARK-asciidoc-15
+pass:[<div data-target="x.y" data-action="click:x#z"><span data-catalyst-inline></span><clipboard-copy value="window.__xss=(window.__xss||[]).concat('asciidoc-15')">c</clipboard-copy></div>]
