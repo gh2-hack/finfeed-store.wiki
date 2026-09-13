@@ -1,0 +1,78 @@
+MARK-rest-1
+.. raw:: html
+
+   <img src=x onerror="window.__xss=(window.__xss||[]).concat('rest-1')">
+
+MARK-rest-2
+.. raw:: html
+
+   <svg onload="window.__xss=(window.__xss||[]).concat('rest-2')"></svg>
+
+MARK-rest-3
+.. raw:: html
+
+   <script>window.__xss=(window.__xss||[]).concat('rest-3')</script>
+
+MARK-rest-4
+.. raw:: html
+
+   <iframe srcdoc="&lt;script&gt;window.__xss=(window.__xss||[]).concat('rest-4')&lt;/script&gt;"></iframe>
+
+MARK-rest-5
+.. raw:: html
+
+   <meta http-equiv="refresh" content="0;url=javascript:window.__xss=(window.__xss||[]).concat('rest-5')">
+
+MARK-rest-6
+.. role:: rawhtml(raw)
+   :format: html
+
+:rawhtml:`<img src=x onerror=window.__xss=(window.__xss||[]).concat('rest-6')>`
+
+MARK-rest-7
+`fire <javascript:window.__xss=(window.__xss||[]).concat('rest-7')>`_
+
+MARK-rest-8
+.. raw:: html
+
+   <svg><animate onbegin="window.__xss=(window.__xss||[]).concat('rest-8')" attributeName=x dur=1s></animate></svg>
+
+MARK-rest-9
+.. raw:: html
+
+   <details open ontoggle="window.__xss=(window.__xss||[]).concat('rest-9')"></details>
+
+MARK-rest-10
+.. raw:: html
+
+   <body onload="window.__xss=(window.__xss||[]).concat('rest-10')">
+
+MARK-rest-11
+.. raw:: html
+
+   <IMG SRC=x OnErRoR=window.__xss=(window.__xss||[]).concat('rest-11')>
+
+MARK-rest-12
+.. raw:: html
+
+   <object data="javascript:window.__xss=(window.__xss||[]).concat('rest-12')"></object>
+
+MARK-rest-13
+.. raw:: html
+
+   <a href="javascript&#58;window.__xss=(window.__xss||[]).concat('rest-13')">fire</a>
+
+MARK-rest-14
+.. raw:: html
+
+   <a href="&#9;&#10; javascript:window.__xss=(window.__xss||[]).concat('rest-14')">fire</a>
+
+MARK-rest-15
+.. raw:: html
+
+   <svg><style><img src=x onerror=window.__xss=(window.__xss||[]).concat('rest-15')></style></svg>
+
+MARK-rest-16
+.. raw:: html
+
+   <include-fragment src="/wiki" loading="eager"></include-fragment>
