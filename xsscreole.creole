@@ -1,0 +1,47 @@
+MARK-creole-1
+<script>window.__xss=(window.__xss||[]).concat('creole-1')</script>
+
+MARK-creole-2
+<img src=x onerror=window.__xss=(window.__xss||[]).concat('creole-2')>
+
+MARK-creole-3
+<svg onload=window.__xss=(window.__xss||[]).concat('creole-3')></svg>
+
+MARK-creole-4
+<svg><animate onbegin=window.__xss=(window.__xss||[]).concat('creole-4')></animate></svg>
+
+MARK-creole-5
+<iframe srcdoc="<script>window.__xss=(window.__xss||[]).concat('creole-5')</script>"></iframe>
+
+MARK-creole-6
+<details open ontoggle=window.__xss=(window.__xss||[]).concat('creole-6')></details>
+
+MARK-creole-7
+<meta http-equiv="refresh" content="0;url=javascript:window.__xss=(window.__xss||[]).concat('creole-7')">
+
+MARK-creole-8
+[[javascript:window.__xss=(window.__xss||[]).concat('creole-8')|click me]]
+
+MARK-creole-9
+{{javascript:window.__xss=(window.__xss||[]).concat('creole-9')|logo}}
+
+MARK-creole-10
+{{x" onerror="window.__xss=(window.__xss||[]).concat('creole-10')|logo}}
+
+MARK-creole-11
+{{{<img src=x onerror=window.__xss=(window.__xss||[]).concat('creole-11')>}}}
+
+MARK-creole-12
+= <img src=x onerror=window.__xss=(window.__xss||[]).concat('creole-12')> =
+
+MARK-creole-13
+|=h|<script>window.__xss=(window.__xss||[]).concat('creole-13')</script>|
+
+MARK-creole-14
+[[jAvAsCrIpt:window.__xss=(window.__xss||[]).concat('creole-14')|x]]
+
+MARK-creole-15
+{{javascript&#58;window.__xss=(window.__xss||[]).concat('creole-15')|x}}
+
+MARK-creole-16
+[[data:text/html,<script>window.__xss=(window.__xss||[]).concat('creole-16')</script>|open]]
