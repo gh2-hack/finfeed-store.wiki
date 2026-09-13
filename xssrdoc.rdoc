@@ -1,0 +1,47 @@
+MARK-rdoc-1
+{run}[javascript:window.__xss=(window.__xss||&#91;&#93;).concat('rdoc-1')]
+
+MARK-rdoc-2
+run[javascript:window.__xss=(window.__xss||&#91;&#93;).concat('rdoc-2')]
+
+MARK-rdoc-3
+link:javascript:window.__xss=(window.__xss||&#91;&#93;).concat('rdoc-3')
+
+MARK-rdoc-4
+{run}[JaVaScRiPt:window.__xss=(window.__xss||&#91;&#93;).concat('rdoc-4')]
+
+MARK-rdoc-9
+{run}[&#106;avascript:window.__xss=(window.__xss||&#91;&#93;).concat('rdoc-9')]
+
+MARK-rdoc-5
+{x}[http://a/ onmouseover=window.__xss=(window.__xss||&#91;&#93;).concat('rdoc-5')]
+
+MARK-rdoc-6
+<img src=x onerror=window.__xss=(window.__xss||[]).concat('rdoc-6')>
+
+MARK-rdoc-7
+<script>window.__xss=(window.__xss||[]).concat('rdoc-7')</script>
+
+MARK-rdoc-8
+<svg onload=window.__xss=(window.__xss||[]).concat('rdoc-8')></svg>
+
+MARK-rdoc-10
+<iframe srcdoc="<script>window.__xss=(window.__xss||[]).concat('rdoc-10')</script>"></iframe>
+
+MARK-rdoc-11
+<meta http-equiv="refresh" content="0;url=javascript:window.__xss=(window.__xss||[]).concat('rdoc-11')">
+
+MARK-rdoc-12
+<details open ontoggle=window.__xss=(window.__xss||[]).concat('rdoc-12')></details>
+
+MARK-rdoc-13
+  <img src=x onerror=window.__xss=(window.__xss||[]).concat('rdoc-13')>
+
+MARK-rdoc-14
+<tt onmouseover="window.__xss=(window.__xss||[]).concat('rdoc-14')">x</tt>
+
+MARK-rdoc-15
+{open}[data:text/html,&#60;script&#62;window.__xss=(window.__xss||&#91;&#93;).concat('rdoc-15')&#60;/script&#62;]
+
+MARK-rdoc-16
+<a data-remote="true" data-url="javascript:window.__xss=(window.__xss||[]).concat('rdoc-16')">x</a>
