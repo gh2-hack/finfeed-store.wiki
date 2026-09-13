@@ -1,0 +1,41 @@
+MARK-textile-1
+notextile. <img src=x onerror=window.__xss=(window.__xss||[]).concat('textile-1')>
+
+MARK-textile-2
+==<svg onload=window.__xss=(window.__xss||[]).concat('textile-2')></svg>==
+
+MARK-textile-3
+<script>window.__xss=(window.__xss||[]).concat('textile-3')</script>
+
+MARK-textile-4
+notextile. <iframe srcdoc="&lt;script&gt;window.__xss=(window.__xss||[]).concat('textile-4')&lt;/script&gt;"></iframe>
+
+MARK-textile-5
+"click me":javascript:window.__xss=(window.__xss||[]).concat('textile-5')
+
+MARK-textile-6
+notextile. <svg><animate onbegin=window.__xss=(window.__xss||[]).concat('textile-6') attributeName=x dur=1s></animate></svg>
+
+MARK-textile-7
+notextile. <meta http-equiv="refresh" content="0;url=javascript:window.__xss=(window.__xss||[]).concat('textile-7')">
+
+MARK-textile-8
+notextile. <details open ontoggle=window.__xss=(window.__xss||[]).concat('textile-8')><summary>x</summary></details>
+
+MARK-textile-9
+"x":javascript&#58;window.__xss=(window.__xss||[]).concat('textile-9')
+
+MARK-textile-10
+notextile. <IMG SRC=x OnErrOr=window.__xss=(window.__xss||[]).concat('textile-10')>
+
+MARK-textile-11
+notextile. <p><style><img src=x onerror=window.__xss=(window.__xss||[]).concat('textile-11')></style></p>
+
+MARK-textile-12
+notextile. <object data="javascript:window.__xss=(window.__xss||[]).concat('textile-12')"></object>
+
+MARK-textile-13
+notextile. <math><maction actiontype="statusline#javascript:window.__xss=(window.__xss||[]).concat('textile-13')">hover</maction></math>
+
+MARK-textile-14
+p{background:url(javascript:window.__xss=(window.__xss||[]).concat('textile-14'))}. gadget
