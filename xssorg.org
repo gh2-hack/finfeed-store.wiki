@@ -1,0 +1,53 @@
+MARK-org-1
+#+BEGIN_HTML
+<img src=x onerror="window.__xss=(window.__xss||[]).concat('org-1')">
+#+END_HTML
+
+MARK-org-2
+#+HTML: <img src=x onerror="window.__xss=(window.__xss||[]).concat('org-2')">
+
+MARK-org-3
+#+BEGIN_EXPORT html
+<svg onload="window.__xss=(window.__xss||[]).concat('org-3')"></svg>
+#+END_EXPORT
+
+MARK-org-4
+#+BEGIN_HTML
+<script>window.__xss=(window.__xss||[]).concat('org-4')</script>
+#+END_HTML
+
+MARK-org-5
+#+BEGIN_HTML
+<iframe srcdoc="<script>window.__xss=(window.__xss||[]).concat('org-5')<\/script>"></iframe>
+#+END_HTML
+
+MARK-org-6
+#+BEGIN_HTML
+<details open ontoggle="window.__xss=(window.__xss||[]).concat('org-6')"><summary>x</summary></details>
+#+END_HTML
+
+MARK-org-7
+#+BEGIN_HTML
+<meta http-equiv="refresh" content="0;url=javascript:window.__xss=(window.__xss||[]).concat('org-7')">
+#+END_HTML
+
+MARK-org-8
+[[javascript:window.__xss=(window.__xss||[]).concat('org-8')][click me]]
+
+MARK-org-9
+#+BEGIN_HTML
+<a href="&#106;&#97;&#118;&#97;&#115;&#99;&#114;&#105;&#112;&#116;:window.__xss=(window.__xss||[]).concat('org-9')">x</a>
+#+END_HTML
+
+MARK-org-10
+#+BEGIN_HTML
+<SvG><AnImAtE onbegin="window.__xss=(window.__xss||[]).concat('org-10')"></AnImAtE></SvG>
+#+END_HTML
+
+MARK-org-11
+@@html:<img src=x onerror="window.__xss=(window.__xss||[]).concat('org-11')">@@
+
+MARK-org-12
+#+BEGIN_HTML
+<p><style><a title="</style><img src=x onerror=window.__xss=(window.__xss||[]).concat('org-12')>"></a></p>
+#+END_HTML
